@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies I Enjoy</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        .toggle-box {
+            display: none;
+        }
+
+        label {
+            display: block;
+            cursor: pointer;
+        }
+        label .game-card {
+            transition: 
+                transform 0.22s ease,
+                box-shadow 0.22s ease,
+                background 0.22s ease;
+        }
+
+        label:hover .game-card {
+            transform: translateY(-6px);
+            box-shadow: 0 5px 16px rgba(0,0,0,0.15);
+            background: #f9faff;
+        }
+
+        .extra-info {
+            max-height: 0;
+            overflow: hidden;
+            opacity: 0;
+            transform: translateY(-8px);
+            background: #eef1ff;
+            border-left: 4px solid #2b3a67;
+            border-radius: 8px;
+            margin-top: 10px;
+            padding: 0 15px;
+            transition: 
+                max-height 0.45s ease,
+                opacity 0.35s ease,
+                transform 0.35s ease;
+        }
+
+        .toggle-box:checked + label .extra-info {
+            max-height: 900px;
+            opacity: 1;
+            transform: translateY(0);
+            padding: 15px;
+        }
+
+        .extra-info img {
+            width: 100%;
+            border-radius: 8px;
+            margin-top: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Hobbies I Enjoy</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="games.html" class="active">Favorite Hobbies</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section>
+            <h2>My Favorite Hobbies</h2>
+            <p>Here are hobbies I often enjoy in my free time:</p>
+
+            <div class="game-list">
+                <input type="checkbox" id="game1" class="toggle-box">
+                <label for="game1">
+                    <div class="game-card">
+                        <img src="monkemode.jpg" alt="Fortnite">
+                        <div class="game-info">
+                            <h3>Listening to Music</h3>
+                            <p>Music allows me and alot of people around the world to express their tastes and emotions from genres of song they listen to. Music is something simple yet complex when it comes to making sounds and vibration that soothe our minds.</p>
+                        </div>
+                    </div>
+
+                    <div class="extra-info">
+                        <p>A favorite band I like is NewJeans. There's not an easy way to describe it but I like the vibe of the songs they make.</p>
+                        <img src="newjeans.jpg" alt="Extra Fortnite Image">
+                    </div>
+                </label>
+                <input type="checkbox" id="game2" class="toggle-box">
+                <label for="game2">
+                    <div class="game-card">
+                        <img src="LEBANONJAMESCHARLESTHETHIRD.webp" alt="Brawl Stars">
+                        <div class="game-info">
+                            <h3>Sports</h3>
+                            <p>Sports is a well known physical activity around the world and I'm one of the people who enjoys it very much when I have the free time. Sports like basketball, football, and badminton are all great sports that I like.</p>
+                        </div>
+                    </div>
+
+                    <div class="extra-info">
+                        <p>Basketball is one of my major interests. While I'm still at an intermediate level when it comes to basketball, I'd love to improve and become good at it because its really fun for me.</p>
+                        <img src="basketballgaming.jpg" alt="Extra Brawl Stars Image">
+                    </div>
+                </label>
+                <input type="checkbox" id="game3" class="toggle-box">
+                <label for="game3">
+                    <div class="game-card">
+                        <img src="travelsuperyay.jpg" alt="Travelling">
+                        <div class="game-info">
+                            <h3>Travelling</h3>
+                            <p>Travelling is the activity of moving from one place to another, often over long distances, using various methods like walking, driving, flying, or sailing, for purposes like leisure, work, or self-discovery, involving journeys and exploring different locations or cultures.</p>
+                        </div>
+                    </div>
+
+                    <div class="extra-info">
+                        <p>I have been travelling quite alot in the past few years. One of the great examples of countries I've been to is Singapore. I've been to Singapore and its quite astonishing and beautiful. Makes me realise that travelling is one of my favorite hobbies because other countries contain such diverse and complex, but delightful culture and tadition, also being something I'd love to explore and know of.</p>
+                        <img src="sengapore.webp" alt="Extra Tomboy Image">
+                    </div>
+                </label>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 My Hobby Website</p>
+    </footer>
+</body>
+</html>
